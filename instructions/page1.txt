@@ -1,0 +1,9 @@
+FLANKER LETTERS TASK
+
+You will see a chain of letters.
+
+Your job is to decide whether the CENTER letter is the SAME as the letters on the sides (the 'flankers').
+
+Respond as quickly and accurately as you can.
+
+Press SPACE to continue.

@@ -1,0 +1,82 @@
+{
+  "task_name": "Flanker Letters Task (Modified Eriksen)",
+  "version": "2.0.1-focusfix",
+  "display": {
+    "fullscreen": true,
+    "screen": 0,
+    "bg_color": [
+      0,
+      0,
+      0
+    ],
+    "text_color": [
+      1,
+      1,
+      1
+    ],
+    "font": "Arial",
+    "stim_height": 0.06,
+    "wrap_width": 1000.0
+  },
+  "keys": {
+    "left": "s",
+    "right": "d",
+    "start": "space",
+    "quit": "escape"
+  },
+  "timing_s": {
+    "blank": 0.1,
+    "fix1": 0.7,
+    "flankers_only": 0.135,
+    "full_string": 0.265,
+    "fix2": 0.6,
+    "response_window": 3.0,
+    "wrong_feedback": 0.5,
+    "break_after_block": 6,
+    "break_duration": 120.0
+  },
+  "design": {
+    "blocks": 10,
+    "trials_per_block": 40,
+    "congruency_ratio": 0.5,
+    "max_same_congruency_in_a_row": 3,
+    "letter_sets": [
+      {
+        "pair_id": "MN",
+        "A": "M",
+        "B": "N"
+      },
+      {
+        "pair_id": "FE",
+        "A": "F",
+        "B": "E"
+      },
+      {
+        "pair_id": "QO",
+        "A": "Q",
+        "B": "O"
+      },
+      {
+        "pair_id": "VU",
+        "A": "V",
+        "B": "U"
+      },
+      {
+        "pair_id": "TI",
+        "A": "T",
+        "B": "I"
+      }
+    ]
+  },
+  "io": {
+    "enabled": false,
+    "backend": "none",
+    "notes": "Placeholder for TTL/trigger output. Add a backend in io_backends/ and enable here."
+  },
+  "behavior": {
+    "instruction_require_click_to_focus": true,
+    "instruction_timeout_s": 0,
+    "allow_mouse_start": true,
+    "show_input_test": true
+  }
+}

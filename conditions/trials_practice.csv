@@ -1,0 +1,9 @@
+pair_id,congruency,target,flanker,stim
+MN,congruent,M,M,MMMMMMMMMMMMMMM
+FE,incongruent,F,E,EEEEEEEEEEEEEEE
+QO,congruent,Q,Q,QQQQQQQQQQQQQQQ
+VU,incongruent,V,U,UUUUUUUUUUUUUUU
+TI,congruent,T,T,TTTTTTTTTTTTTTT
+MN,incongruent,N,M,MMMMMMMMMMMMMMM
+FE,congruent,F,F,FFFFFFFFFFFFFFF
+QO,incongruent,O,Q,QQQQQQQQQQQQQQQ

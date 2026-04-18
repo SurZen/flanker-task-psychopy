@@ -1,0 +1,7 @@
+# Flanker Task (Modified Eriksen)
+# Mind After Midnight Study, University of Arizona
+# Install: pip install -r requirements.txt
+# Note: PsychoPy is best installed via standalone installer at psychopy.org
+#       or via: pip install psychopy
+
+numpy>=1.24

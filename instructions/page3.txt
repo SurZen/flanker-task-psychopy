@@ -1,0 +1,11 @@
+TIMING & FEEDBACK
+
+Each trial is brief.
+
+If you respond incorrectly or too slowly, you will see:  WRONG
+
+If you respond correctly, there is no feedback.
+
+There is a short break halfway through.
+
+Press SPACE to start the task.

@@ -1,0 +1,8 @@
+RESPONSES
+
+Use the keys to indicate whether the center letter matches the flankers:
+
+S  = letters are the SAME
+D  = letters are DIFFERENT
+
+Press SPACE to continue.

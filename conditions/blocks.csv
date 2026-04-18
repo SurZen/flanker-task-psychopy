@@ -1,0 +1,11 @@
+block_num,pair_id,letter_A,letter_B,mapping
+1,MN,M,N,A
+2,MN,M,N,B
+3,FE,F,E,A
+4,FE,F,E,B
+5,QO,Q,O,A
+6,QO,Q,O,B
+7,VU,V,U,A
+8,VU,V,U,B
+9,TI,T,I,A
+10,TI,T,I,B
